@@ -6,7 +6,7 @@ All additions made to the Client class.
 
 | Name | Type | Description |
 |-|-|-|
-| applicationCommands | Cache | All global commands currently cached to the client. This also contains guild commands if the client has not been run yet. Note: This is not updated by gateway events, you can request an update by using `Client:cacheCommands()`. |
+| applicationCommands | [Cache](https://github.com/SinisterRectus/Discordia/wiki/Cache) | All global commands currently cached to the client. This also contains guild commands if the client has not been run yet. Note: This is not updated by gateway events, you can request an update by using `Client:cacheCommands()`. |
 
 ## Methods
 

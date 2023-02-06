@@ -1,6 +1,6 @@
 #### *extends Snowflake*
 
-Represents an application command of any type. This object has no way to update automatically, so changes will not register until manually requested, this usually isnt an issue unless you control the bot through multiple different instances. No check are made for whether an operation is valid for the type of command you are making, so be weary what you are inputting.
+Represents an application command of any type. This object has no way to update automatically, so changes will not register until manually requested, this usually isnt an issue unless you control the bot through multiple different instances. No checks are made for whether an operation is valid for the type of command you are making, so be weary what you are inputting.
 
 *Instances of this class should not be constructed by users.*
 

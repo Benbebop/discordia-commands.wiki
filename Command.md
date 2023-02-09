@@ -151,3 +151,14 @@ Set whether this command is age-restricted.
 
 ----
 
+### callback(callback)
+
+| Parameter | Type |
+|-|-|
+| callback | function |
+
+Subscribe a function to this command. When the command is used the function is called with the interaction object, command arguments, and ordered command arguments.
+
+**Returns:** 
+
+----

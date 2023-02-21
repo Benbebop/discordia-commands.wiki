@@ -16,16 +16,16 @@ Represents an option in a slash command.
 | Name | Type | Description |
 |-|-|-|
 | command | [[Command]] | A shortcut to the command object to which this option is a part of. |
-| type | number | The option type. See the `applicationCommandOptionType` enumeration for a human-readable representation. |
 | name | string | The name of the option. This should be between 1 and 32 characters in length. |
 | description | string | The command's description. Idk how long this should be, figure out yourself. |
-| required | boolean | Whether this option is required in order to run the command. |
+| type | number | The option type. See the `applicationCommandOptionType` enumeration for a human-readable representation. |
 | choices | nil | A table of all choices attached to this option. |
 | options | table | A table of all options attached to this option. |
 | minValue | number | The minimum value this option can represent. |
 | maxValue | number | The maximum value this option can represent. |
 | minLength | number | The minimum length a string value of this option can be. |
 | maxLength | number | The maximum length a string value of this option can be. |
+| required | boolean | Whether this option is required in order to run the command. |
 
 ## Methods Inherited From [Container](https://github.com/SinisterRectus/Discordia/wiki/Container)
 

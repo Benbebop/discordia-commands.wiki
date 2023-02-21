@@ -73,4 +73,4 @@ Returns a unique Date object that represents when the object was created by Disc
 
 *This method always makes an HTTP request at the end of the event loop.*
 
-**Returns:** boolean
+**Returns:** [[Option]]

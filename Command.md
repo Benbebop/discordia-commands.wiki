@@ -19,8 +19,8 @@ Represents an Application Command.
 | Name | Type | Description |
 |-|-|-|
 | type | number | The command type. See the `applicationCommandType` enumeration for a human-readable representation. |
-| guild | nil/string/[Guild](https://github.com/SinisterRectus/Discordia/wiki/Guild) | The snowflake id/object of the guild this command belongs to, if it is a guild id. |
-| options | [Cache](https://github.com/SinisterRectus/Discordia/wiki/Cache) | An iterable cache of all options attached to this command. |
+| guild | nil/string/[Guild](https://github.com/SinisterRectus/Discordia/wiki/Guild) | The snowflake id/object of the guild this command belongs to, if it is a guild command. |
+| options | table | A table of all options attached to this command. |
 | name | string | The name of the command. This should be between 1 and 32 characters in length. |
 | description | string | The command's description. Idk how long this should be, figure out yourself. |
 | nsfw | boolean | Whether this command is marked as NSFW (not safe for work). |

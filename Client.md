@@ -13,7 +13,7 @@ For an explanation of Client see the [main discordia article](https://github.com
 ### newSlashCommand(name, guild)
 
 | Parameter | Type | Optional |
-|-|-|-|
+|-|-|:-:|
 | name | string |  |
 | guild | Guild-ID-Resolvable | ✔ |
 
@@ -28,7 +28,7 @@ Creates a slash command, if a guild is provided it will create the command under
 ### newUserCommand(name, guild)
 
 | Parameter | Type | Optional |
-|-|-|-|
+|-|-|:-:|
 | name | string |  |
 | guild | Guild-ID-Resolvable | ✔ |
 
@@ -43,7 +43,7 @@ Creates a user command, if a guild is provided it will create the command under 
 ### newMessageCommand(name, guild)
 
 | Parameter | Type | Optional |
-|-|-|-|
+|-|-|:-:|
 | name | string |  |
 | guild | Guild-ID-Resolvable | ✔ |
 

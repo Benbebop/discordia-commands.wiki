@@ -1,10 +1,10 @@
-#### *extends [[Snowflake]]*
+#### *extends [Snowflake](https://github.com/SinisterRectus/Discordia/wiki/Snowflake)*
 
 Represents an Application Command.
 
 *Instances of this class should not be constructed by users.*
 
-## Properties Inherited From [[Snowflake]]
+## Properties Inherited From [Snowflake](https://github.com/SinisterRectus/Discordia/wiki/Snowflake)
 
 | Name | Type | Description |
 |-|-|-|
@@ -26,7 +26,7 @@ Represents an Application Command.
 | nsfw | boolean | Whether this command is marked as NSFW (not safe for work). |
 | version | string | Legit no idea XD. |
 
-## Methods Inherited From [[Snowflake]]
+## Methods Inherited From [Snowflake](https://github.com/SinisterRectus/Discordia/wiki/Snowflake)
 
 ### __eq()
 
@@ -58,7 +58,7 @@ Returns a unique Date object that represents when the object was created by Disc
 
 *This method only operates on data in memory.*
 
-**Returns:** [[Date]]
+**Returns:** [Date](https://github.com/SinisterRectus/Discordia/wiki/Date)
 
 ----
 

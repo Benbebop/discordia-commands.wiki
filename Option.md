@@ -21,10 +21,10 @@ Represents an option in a slash command.
 | type | number | The option type. See the `applicationCommandOptionType` enumeration for a human-readable representation. |
 | choices | nil | A table of all choices attached to this option. |
 | options | table | A table of all options attached to this option. |
-| minValue | number | The minimum value this option can represent. |
-| maxValue | number | The maximum value this option can represent. |
-| minLength | number | The minimum length a string value of this option can be. |
-| maxLength | number | The maximum length a string value of this option can be. |
+| minValue | nil/number | The minimum value this option can represent. |
+| maxValue | nil/number | The maximum value this option can represent. |
+| minLength | nil/number | The minimum length a string value of this option can be. |
+| maxLength | nil/number | The maximum length a string value of this option can be. |
 | required | boolean | Whether this option is required in order to run the command. |
 
 ## Methods Inherited From [Container](https://github.com/SinisterRectus/Discordia/wiki/Container)

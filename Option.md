@@ -15,6 +15,7 @@ Represents an option in a slash command.
 
 | Name | Type | Description |
 |-|-|-|
+| command | [[Command]] | A shortcut to the command object to which this option is a part of. |
 | type | number | The option type. See the `applicationCommandOptionType` enumeration for a human-readable representation. |
 | name | string | The name of the option. This should be between 1 and 32 characters in length. |
 | description | string | The command's description. Idk how long this should be, figure out yourself. |
